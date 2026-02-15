@@ -1,0 +1,1032 @@
+Понял! Убираю столбец со скриншотами и делаю **МАКСИМАЛЬНО ТОЧНЫЕ КОМАНДЫ** — со всеми строками, которые нужно вставить, именами файлов и точным синтаксисом.
+
+Вот исправленный HTML:
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ДИПЛОМНЫЕ КОМАНДЫ</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+            background: #0b1a2f;
+            margin: 0;
+            padding: 20px;
+            color: #e6edf3;
+        }
+        h1 {
+            text-align: center;
+            font-weight: 500;
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: #ffd966;
+        }
+        h2 {
+            background: #1e3b5c;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 40px 10px 10px 40px;
+            font-weight: 500;
+            font-size: 1.8rem;
+            margin: 40px 0 20px 0;
+            border-left: 8px solid #ffb347;
+        }
+        h3 {
+            color: #b8d8fc;
+            margin: 30px 0 10px 0;
+            font-size: 1.6rem;
+            border-bottom: 2px solid #2e4e6e;
+            padding-bottom: 5px;
+        }
+        .table-container {
+            overflow-x: auto;
+            border-radius: 18px;
+            background: #112436;
+            margin-bottom: 30px;
+            border: 1px solid #2e5270;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            min-width: 900px;
+        }
+        th {
+            background: #0d2a41;
+            color: #ffde9e;
+            font-weight: 600;
+            padding: 16px 8px;
+            border-bottom: 3px solid #f39c12;
+        }
+        td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #1e405b;
+            vertical-align: top;
+        }
+        tr:hover td { background: #173e5a; }
+        .step {
+            font-weight: 700;
+            color: #f1c40f;
+            text-align: center;
+            width: 40px;
+        }
+        .cmd {
+            font-family: 'JetBrains Mono', monospace;
+            background: #06212e;
+            padding: 6px 10px;
+            border-radius: 8px;
+            color: #a6e22e;
+            display: inline-block;
+            margin: 2px 0;
+            border-left: 4px solid #2ecc71;
+            white-space: pre-wrap;
+            width: 100%;
+        }
+        .config {
+            font-family: 'JetBrains Mono', monospace;
+            background: #1d3a4a;
+            padding: 8px 12px;
+            border-radius: 8px;
+            color: #f8f8f2;
+            display: block;
+            margin: 5px 0;
+            border: 1px solid #f39c12;
+            white-space: pre-wrap;
+        }
+        .file {
+            color: #ffb86b;
+            font-weight: 600;
+        }
+        footer {
+            text-align: center;
+            margin: 50px 0 20px;
+            color: #6688aa;
+        }
+    </style>
+</head>
+<body>
+    <h1>КОМАНДЫ ПРЕДНАСТРОЙКИ</h1>
+    <p style="text-align:center; color:#bbb;">🔹 Все команды даны точно как в файле, со всеми строками конфигов</p>
+
+    <!-- ======================== rtr-cod ======================== -->
+    <h2>🌐 rtr-cod (EcoRouter) — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Вход</td><td><span class="cmd">enable</span></td></tr>
+                <tr><td class="step">2</td><td>Конфигурация</td><td><span class="cmd">configure terminal</span></td></tr>
+                <tr><td class="step">3</td><td>Имя устройства</td><td><span class="cmd">hostname rtr-cod</span></td></tr>
+                <tr><td class="step">4</td><td>Доменное имя</td><td><span class="cmd">ip domain-name cod.ssa2026.region</span></td></tr>
+                <tr><td class="step">5</td><td>Сохранение</td><td><span class="cmd">write memory</span></td></tr>
+                <tr><td class="step">6</td><td>Проверка имени</td><td><span class="cmd">show hostname</span></td></tr>
+                <tr><td class="step">7</td><td>Проверка домена</td><td><span class="cmd">show running-config | include domain-name</span></td></tr>
+                <tr><td class="step">8</td><td>Просмотр портов</td><td><span class="cmd">show port brief</span></td></tr>
+                <tr><td class="step">9</td><td>Создать интерфейс isp</td><td><span class="cmd">interface isp</span></td></tr>
+                <tr><td class="step">10</td><td>IP isp</td><td><span class="cmd">ip address 178.207.179.4/29</span></td></tr>
+                <tr><td class="step">11</td><td>Описание isp</td><td><span class="cmd">description "Connecting to an ISP provider"</span></td></tr>
+                <tr><td class="step">12</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">13</td><td>Создать интерфейс fw-cod</td><td><span class="cmd">interface fw-cod</span></td></tr>
+                <tr><td class="step">14</td><td>IP fw-cod</td><td><span class="cmd">ip address 172.16.1.1/30</span></td></tr>
+                <tr><td class="step">15</td><td>Описание fw-cod</td><td><span class="cmd">description "Connecting to fw-cod"</span></td></tr>
+                <tr><td class="step">16</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">17</td><td>Проверка интерфейсов</td><td><span class="cmd">show ip interface brief</span></td></tr>
+                <tr><td class="step">18</td><td>Порт te0</td><td><span class="cmd">port te0</span></td></tr>
+                <tr><td class="step">19</td><td>Service instance te0/isp</td><td><span class="cmd">service-instance te0/isp</span></td></tr>
+                <tr><td class="step">20</td><td>Encapsulation untagged</td><td><span class="cmd">encapsulation untagged</span></td></tr>
+                <tr><td class="step">21</td><td>Connect to isp</td><td><span class="cmd">connect ip interface isp</span></td></tr>
+                <tr><td class="step">22</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">23</td><td>Выход из порта</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">24</td><td>Порт te1</td><td><span class="cmd">port te1</span></td></tr>
+                <tr><td class="step">25</td><td>Service instance te1/fw-cod</td><td><span class="cmd">service-instance te1/fw-cod</span></td></tr>
+                <tr><td class="step">26</td><td>Encapsulation untagged</td><td><span class="cmd">encapsulation untagged</span></td></tr>
+                <tr><td class="step">27</td><td>Connect to fw-cod</td><td><span class="cmd">connect ip interface fw-cod</span></td></tr>
+                <tr><td class="step">28</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">29</td><td>Выход из порта</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">30</td><td>Сохранение</td><td><span class="cmd">write memory</span></td></tr>
+                <tr><td class="step">31</td><td>Проверка service-instance</td><td><span class="cmd">show service-instance brief</span></td></tr>
+                <tr><td class="step">32</td><td>BGP процесс</td><td><span class="cmd">router bgp 64500</span></td></tr>
+                <tr><td class="step">33</td><td>Router-ID</td><td><span class="cmd">bgp router-id 178.207.179.4</span></td></tr>
+                <tr><td class="step">34</td><td>Сосед ISP</td><td><span class="cmd">neighbor 178.207.179.1 remote-as 31133</span></td></tr>
+                <tr><td class="step">35</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">36</td><td>Проверка BGP</td><td><span class="cmd">show ip bgp summary</span></td></tr>
+                <tr><td class="step">37</td><td>Проверка маршрутов</td><td><span class="cmd">show ip route</span></td></tr>
+                <tr><td class="step">38</td><td>GRE туннель</td><td><span class="cmd">interface tunnel.0</span></td></tr>
+                <tr><td class="step">39</td><td>IP туннеля</td><td><span class="cmd">ip address 10.10.10.1/30</span></td></tr>
+                <tr><td class="step">40</td><td>Режим GRE</td><td><span class="cmd">ip tunnel 178.207.179.4 178.207.179.28 mode gre</span></td></tr>
+                <tr><td class="step">41</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">42</td><td>Проверка туннеля</td><td><span class="cmd">show interface tunnel.0</span></td></tr>
+                <tr><td class="step">43</td><td>NAT outside isp</td><td><span class="cmd">interface isp → ip nat outside → exit</span></td></tr>
+                <tr><td class="step">44</td><td>NAT inside fw-cod</td><td><span class="cmd">interface fw-cod → ip nat inside → exit</span></td></tr>
+                <tr><td class="step">45</td><td>NAT pool fw-cod</td><td><span class="cmd">ip nat pool fw-cod 172.16.1.1-172.16.1.2</span></td></tr>
+                <tr><td class="step">46</td><td>NAT pool vlan100</td><td><span class="cmd">ip nat pool vlan100 192.168.10.1-192.168.10.254</span></td></tr>
+                <tr><td class="step">47</td><td>NAT pool vlan300</td><td><span class="cmd">ip nat pool vlan300 192.168.30.1-192.168.30.254</span></td></tr>
+                <tr><td class="step">48</td><td>NAT pool vlan400</td><td><span class="cmd">ip nat pool vlan400 192.168.40.1-192.168.40.254</span></td></tr>
+                <tr><td class="step">49</td><td>NAT pool vlan500</td><td><span class="cmd">ip nat pool vlan500 192.168.50.1-192.168.50.254</span></td></tr>
+                <tr><td class="step">50</td><td>Правило NAT fw-cod</td><td><span class="cmd">ip nat source dynamic inside pool fw-cod overload interface isp</span></td></tr>
+                <tr><td class="step">51</td><td>Правило NAT vlan100</td><td><span class="cmd">ip nat source dynamic inside pool vlan100 overload interface isp</span></td></tr>
+                <tr><td class="step">52</td><td>Правило NAT vlan300</td><td><span class="cmd">ip nat source dynamic inside pool vlan300 overload interface isp</span></td></tr>
+                <tr><td class="step">53</td><td>Правило NAT vlan400</td><td><span class="cmd">ip nat source dynamic inside pool vlan400 overload interface isp</span></td></tr>
+                <tr><td class="step">54</td><td>Правило NAT vlan500</td><td><span class="cmd">ip nat source dynamic inside pool vlan500 overload interface isp</span></td></tr>
+                <tr><td class="step">55</td><td>Статика к vlan100</td><td><span class="cmd">ip route 192.168.10.0/24 172.16.1.2</span></td></tr>
+                <tr><td class="step">56</td><td>Статика к vlan300</td><td><span class="cmd">ip route 192.168.30.0/24 172.16.1.2</span></td></tr>
+                <tr><td class="step">57</td><td>Статика к vlan400</td><td><span class="cmd">ip route 192.168.40.0/24 172.16.1.2</span></td></tr>
+                <tr><td class="step">58</td><td>Статика к vlan500</td><td><span class="cmd">ip route 192.168.50.0/24 172.16.1.2</span></td></tr>
+                <tr><td class="step">59</td><td>OSPF процесс</td><td><span class="cmd">router ospf 1</span></td></tr>
+                <tr><td class="step">60</td><td>Router-ID OSPF</td><td><span class="cmd">router-id 10.10.10.1</span></td></tr>
+                <tr><td class="step">61</td><td>Passive default</td><td><span class="cmd">passive-interface default</span></td></tr>
+                <tr><td class="step">62</td><td>Активировать туннель</td><td><span class="cmd">no passive-interface tunnel.0</span></td></tr>
+                <tr><td class="step">63</td><td>Redistribute static</td><td><span class="cmd">redistribute static</span></td></tr>
+                <tr><td class="step">64</td><td>Сеть туннеля</td><td><span class="cmd">network 10.10.10.0/30 area 0</span></td></tr>
+                <tr><td class="step">65</td><td>Сеть к fw-cod</td><td><span class="cmd">network 172.16.1.0/30 area 0</span></td></tr>
+                <tr><td class="step">66</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">67</td><td>Аутентификация</td><td><span class="cmd">interface tunnel.0</span></td></tr>
+                <tr><td class="step">68</td><td>Аутентификация MD5</td><td><span class="cmd">ip ospf authentication message-digest</span></td></tr>
+                <tr><td class="step">69</td><td>Ключ MD5</td><td><span class="cmd">ip ospf message-digest-key 1 md5 P@ssw0rd</span></td></tr>
+                <tr><td class="step">70</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">71</td><td>NTP timezone</td><td><span class="cmd">ntp timezone utc+3</span></td></tr>
+                <tr><td class="step">72</td><td>NTP сервер</td><td><span class="cmd">ntp server 100.100.100.100</span></td></tr>
+                <tr><td class="step">73</td><td>SNMP enable</td><td><span class="cmd">snmp-server enable snmp</span></td></tr>
+                <tr><td class="step">74</td><td>SNMP community</td><td><span class="cmd">snmp-server community public ro</span></td></tr>
+                <tr><td class="step">75</td><td>RADIUS</td><td><span class="cmd">security none</span></td></tr>
+                <tr><td class="step">76</td><td>RADIUS сервер</td><td><span class="cmd">aaa radius-server 192.168.10.1 port 1812 secret P@ssw0rd auth</span></td></tr>
+                <tr><td class="step">77</td><td>Приоритет</td><td><span class="cmd">aaa precedence local radius</span></td></tr>
+                <tr><td class="step">78</td><td>Финальное сохранение</td><td><span class="cmd">write memory</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== rtr-a ======================== -->
+    <h2>🌐 rtr-a (EcoRouter) — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Имя устройства</td><td><span class="cmd">hostname rtr-a</span></td></tr>
+                <tr><td class="step">2</td><td>Доменное имя</td><td><span class="cmd">ip domain-name office.ssa2026.region</span></td></tr>
+                <tr><td class="step">3</td><td>Интерфейс isp</td><td><span class="cmd">interface isp</span></td></tr>
+                <tr><td class="step">4</td><td>IP isp</td><td><span class="cmd">ip address 178.207.179.28/29</span></td></tr>
+                <tr><td class="step">5</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">6</td><td>Интерфейс vl100</td><td><span class="cmd">interface vl100</span></td></tr>
+                <tr><td class="step">7</td><td>IP vl100</td><td><span class="cmd">ip address 172.20.10.254/24</span></td></tr>
+                <tr><td class="step">8</td><td>Описание vl100</td><td><span class="cmd">description "VLAN - SRV"</span></td></tr>
+                <tr><td class="step">9</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">10</td><td>Интерфейс vl200</td><td><span class="cmd">interface vl200</span></td></tr>
+                <tr><td class="step">11</td><td>IP vl200</td><td><span class="cmd">ip address 172.20.20.254/24</span></td></tr>
+                <tr><td class="step">12</td><td>Описание vl200</td><td><span class="cmd">description "VLAN - CLI"</span></td></tr>
+                <tr><td class="step">13</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">14</td><td>Интерфейс vl300</td><td><span class="cmd">interface vl300</span></td></tr>
+                <tr><td class="step">15</td><td>IP vl300</td><td><span class="cmd">ip address 172.20.30.254/24</span></td></tr>
+                <tr><td class="step">16</td><td>Описание vl300</td><td><span class="cmd">description "VLAN - MGMT"</span></td></tr>
+                <tr><td class="step">17</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">18</td><td>Порт te0 (ISP)</td><td><span class="cmd">port te0</span></td></tr>
+                <tr><td class="step">19</td><td>SI te0/isp</td><td><span class="cmd">service-instance te0/isp</span></td></tr>
+                <tr><td class="step">20</td><td>Encapsulation untagged</td><td><span class="cmd">encapsulation untagged</span></td></tr>
+                <tr><td class="step">21</td><td>Connect isp</td><td><span class="cmd">connect ip interface isp</span></td></tr>
+                <tr><td class="step">22</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">23</td><td>Выход из порта</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">24</td><td>Порт te1</td><td><span class="cmd">port te1</span></td></tr>
+                <tr><td class="step">25</td><td>SI te1/vl100</td><td><span class="cmd">service-instance te1/vl100</span></td></tr>
+                <tr><td class="step">26</td><td>Encapsulation dot1q 100</td><td><span class="cmd">encapsulation dot1q 100</span></td></tr>
+                <tr><td class="step">27</td><td>Rewrite pop 1</td><td><span class="cmd">rewrite pop 1</span></td></tr>
+                <tr><td class="step">28</td><td>Connect vl100</td><td><span class="cmd">connect ip interface vl100</span></td></tr>
+                <tr><td class="step">29</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">30</td><td>SI te1/vl200</td><td><span class="cmd">service-instance te1/vl200</span></td></tr>
+                <tr><td class="step">31</td><td>Encapsulation dot1q 200</td><td><span class="cmd">encapsulation dot1q 200</span></td></tr>
+                <tr><td class="step">32</td><td>Rewrite pop 1</td><td><span class="cmd">rewrite pop 1</span></td></tr>
+                <tr><td class="step">33</td><td>Connect vl200</td><td><span class="cmd">connect ip interface vl200</span></td></tr>
+                <tr><td class="step">34</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">35</td><td>SI te1/vl300</td><td><span class="cmd">service-instance te1/vl300</span></td></tr>
+                <tr><td class="step">36</td><td>Encapsulation dot1q 300</td><td><span class="cmd">encapsulation dot1q 300</span></td></tr>
+                <tr><td class="step">37</td><td>Rewrite pop 1</td><td><span class="cmd">rewrite pop 1</span></td></tr>
+                <tr><td class="step">38</td><td>Connect vl300</td><td><span class="cmd">connect ip interface vl300</span></td></tr>
+                <tr><td class="step">39</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">40</td><td>Выход из порта</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">41</td><td>Статический маршрут</td><td><span class="cmd">ip route 0.0.0.0/0 178.207.179.25</span></td></tr>
+                <tr><td class="step">42</td><td>GRE туннель</td><td><span class="cmd">interface tunnel.0</span></td></tr>
+                <tr><td class="step">43</td><td>IP туннеля</td><td><span class="cmd">ip address 10.10.10.2/30</span></td></tr>
+                <tr><td class="step">44</td><td>Режим GRE</td><td><span class="cmd">ip tunnel 178.207.179.28 178.207.179.4 mode gre</span></td></tr>
+                <tr><td class="step">45</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">46</td><td>NAT outside isp</td><td><span class="cmd">interface isp → ip nat outside → exit</span></td></tr>
+                <tr><td class="step">47</td><td>NAT inside vl100</td><td><span class="cmd">interface vl100 → ip nat inside → exit</span></td></tr>
+                <tr><td class="step">48</td><td>NAT inside vl200</td><td><span class="cmd">interface vl200 → ip nat inside → exit</span></td></tr>
+                <tr><td class="step">49</td><td>NAT inside vl300</td><td><span class="cmd">interface vl300 → ip nat inside → exit</span></td></tr>
+                <tr><td class="step">50</td><td>NAT pool office</td><td><span class="cmd">ip nat pool office 172.20.0.0-172.20.255.255</span></td></tr>
+                <tr><td class="step">51</td><td>NAT правило</td><td><span class="cmd">ip nat source dynamic inside pool office overload interface isp</span></td></tr>
+                <tr><td class="step">52</td><td>OSPF процесс</td><td><span class="cmd">router ospf 1</span></td></tr>
+                <tr><td class="step">53</td><td>Router-ID OSPF</td><td><span class="cmd">router-id 10.10.10.2</span></td></tr>
+                <tr><td class="step">54</td><td>Passive default</td><td><span class="cmd">passive-interface default</span></td></tr>
+                <tr><td class="step">55</td><td>Активировать туннель</td><td><span class="cmd">no passive-interface tunnel.0</span></td></tr>
+                <tr><td class="step">56</td><td>Сеть туннеля</td><td><span class="cmd">network 10.10.10.0/30 area 0</span></td></tr>
+                <tr><td class="step">57</td><td>Сеть vl100</td><td><span class="cmd">network 172.20.10.0/24 area 0</span></td></tr>
+                <tr><td class="step">58</td><td>Сеть vl200</td><td><span class="cmd">network 172.20.20.0/24 area 0</span></td></tr>
+                <tr><td class="step">59</td><td>Сеть vl300</td><td><span class="cmd">network 172.20.30.0/24 area 0</span></td></tr>
+                <tr><td class="step">60</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">61</td><td>Аутентификация туннеля</td><td><span class="cmd">interface tunnel.0</span></td></tr>
+                <tr><td class="step">62</td><td>Аутентификация MD5</td><td><span class="cmd">ip ospf authentication message-digest</span></td></tr>
+                <tr><td class="step">63</td><td>Ключ MD5</td><td><span class="cmd">ip ospf message-digest-key 1 md5 P@ssw0rd</span></td></tr>
+                <tr><td class="step">64</td><td>Выход</td><td><span class="cmd">exit</span></td></tr>
+                <tr><td class="step">65</td><td>NTP timezone</td><td><span class="cmd">ntp timezone utc+3</span></td></tr>
+                <tr><td class="step">66</td><td>NTP сервер</td><td><span class="cmd">ntp server 100.100.100.100</span></td></tr>
+                <tr><td class="step">67</td><td>SNMP enable</td><td><span class="cmd">snmp-server enable snmp</span></td></tr>
+                <tr><td class="step">68</td><td>SNMP community</td><td><span class="cmd">snmp-server community public ro</span></td></tr>
+                <tr><td class="step">69</td><td>Сохранение</td><td><span class="cmd">write memory</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== fw-cod ======================== -->
+    <h2>🛡️ fw-cod (Ideco) — ТОЧНЫЕ ДЕЙСТВИЯ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точное действие/команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Создание админа</td><td><span class="cmd">логин: admin</span><br><span class="cmd">пароль: P@ssw0rd1234</span></td></tr>
+                <tr><td class="step">2</td><td>Меню интерфейсов</td><td><span class="cmd">Ethernet-интерфейсы (3) → Создать интерфейс (3)</span></td></tr>
+                <tr><td class="step">3</td><td>Имя интерфейса</td><td><span class="cmd">to_rtr-cod</span></td></tr>
+                <tr><td class="step">4</td><td>Роль</td><td><span class="cmd">LAN</span></td></tr>
+                <tr><td class="step">5</td><td>Контекст</td><td><span class="cmd">Корневой контекст</span></td></tr>
+                <tr><td class="step">6</td><td>Настройка сети</td><td><span class="cmd">Вручную</span></td></tr>
+                <tr><td class="step">7</td><td>IP адрес</td><td><span class="cmd">172.16.1.2/30</span></td></tr>
+                <tr><td class="step">8</td><td>Временный маршрут</td><td><span class="cmd">ip route add 0.0.0.0/0 via 172.16.1.1</span></td></tr>
+                <tr><td class="step">9</td><td>Вход в веб</td><td><span class="cmd">https://172.16.1.2:8443</span><br>логин <span class="cmd">admin</span> пароль <span class="cmd">P@ssw0rd1234</span></td></tr>
+                <tr><td class="step">10</td><td>Имя устройства</td><td>Общие настройки → <span class="cmd">fw-cod.cod.ssa2026.region</span></td></tr>
+                <tr><td class="step">11</td><td>Объект gateway</td><td>Объекты → IP-адрес: имя <span class="cmd">gateway</span>, адрес <span class="cmd">172.16.1.1</span></td></tr>
+                <tr><td class="step">12</td><td>Постоянный маршрут</td><td>Сервисы → таблица маршрутизации → Добавить:<br>Название <span class="cmd">to_rtr-cod</span>, Назначение <span class="cmd">Любой</span>, Интерфейс <span class="cmd">to_rtr-cod</span>, Шлюз <span class="cmd">gateway</span></td></tr>
+                <tr><td class="step">13</td><td>Лицензия</td><td>Управление сервером → Лицензия → Автоматическое обновление → Сохранить → Зарегистрировать</td></tr>
+                <tr><td class="step">14</td><td>Базовый интерфейс</td><td>Сервисы → VLAN → Добавить:<br>имя <span class="cmd">to_sw1-cod</span>, роль <span class="cmd">LAN</span>, порт к sw1-cod, режим <span class="cmd">Без конфигурации</span></td></tr>
+                <tr><td class="step">15</td><td>VLAN 100</td><td>Добавить VLAN: имя <span class="cmd">vlan100</span>, базовый <span class="cmd">to_sw1-cod</span>, тег <span class="cmd">100</span>, IP <span class="cmd">192.168.10.254/24</span></td></tr>
+                <tr><td class="step">16</td><td>VLAN 300</td><td>Добавить VLAN: имя <span class="cmd">vlan300</span>, тег <span class="cmd">300</span>, IP <span class="cmd">192.168.30.254/24</span></td></tr>
+                <tr><td class="step">17</td><td>VLAN 400</td><td>Добавить VLAN: имя <span class="cmd">vlan400</span>, тег <span class="cmd">400</span>, IP <span class="cmd">192.168.40.254/24</span></td></tr>
+                <tr><td class="step">18</td><td>VLAN 500</td><td>Добавить VLAN: имя <span class="cmd">vlan500</span>, тег <span class="cmd">500</span>, IP <span class="cmd">192.168.50.254/24</span></td></tr>
+                <tr><td class="step">19</td><td>NTP сервер</td><td>Сервисы → NTP-сервер → Добавить: <span class="cmd">100.100.100.100</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== ALT временный интернет ======================== -->
+    <h2>🐧 ALT Linux — ВРЕМЕННЫЙ ИНТЕРНЕТ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда (офис)</th><th>Точная команда (ЦОД)</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Создать VLAN</td><td><span class="cmd">ip link add link ens19 name ens19.300 type vlan id 300</span></td><td><span class="cmd">ip link add link ens19 name ens19.300 type vlan id 300</span></td></tr>
+                <tr><td class="step">2</td><td>Поднять</td><td><span class="cmd">ip link set dev ens19.300 up</span></td><td><span class="cmd">ip link set dev ens19.300 up</span></td></tr>
+                <tr><td class="step">3</td><td>Назначить IP</td><td><span class="cmd">ip addr add 172.20.30.X/24 dev ens19.300</span></td><td><span class="cmd">ip addr add 192.168.30.X/24 dev ens19.300</span></td></tr>
+                <tr><td class="step">4</td><td>Шлюз</td><td><span class="cmd">ip route add 0.0.0.0/0 via 172.20.30.254</span></td><td><span class="cmd">ip route add 0.0.0.0/0 via 192.168.30.254</span></td></tr>
+                <tr><td class="step">5</td><td>DNS</td><td colspan="2"><span class="cmd">echo "nameserver 77.88.8.8" > /etc/resolv.conf</span></td></tr>
+                <tr><td class="step">6</td><td>Проверка</td><td colspan="2"><span class="cmd">ping ya.ru</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== ALT имя хоста ======================== -->
+    <h2>🐧 ALT Linux — ИМЯ ХОСТА</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установить имя</td><td><span class="cmd">hostnamectl set-hostname ПОЛНОЕ_ИМЯ.ssa2026.region; exec bash</span></td></tr>
+                <tr><td class="step">2</td><td>Пример офис</td><td><span class="cmd">hostnamectl set-hostname sw1-a.office.ssa2026.region; exec bash</span></td></tr>
+                <tr><td class="step">3</td><td>Пример ЦОД</td><td><span class="cmd">hostnamectl set-hostname sw1-cod.cod.ssa2026.region; exec bash</span></td></tr>
+                <tr><td class="step">4</td><td>Править /etc/sysconfig/network</td><td><span class="cmd">vim /etc/sysconfig/network</span><br>добавить строку: <span class="cmd">HOSTNAME=sw1-a.office.ssa2026.region</span></td></tr>
+                <tr><td class="step">5</td><td>Проверка</td><td><span class="cmd">hostname -f</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== ALT установка OVS ======================== -->
+    <h2>🐧 ALT Linux — УСТАНОВКА OPEN VSWITCH</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Обновление</td><td><span class="cmd">apt-get update</span></td></tr>
+                <tr><td class="step">2</td><td>Установка OVS</td><td><span class="cmd">apt-get install -y openvswitch</span></td></tr>
+                <tr><td class="step">3</td><td>Включить OVS</td><td><span class="cmd">systemctl enable --now openvswitch</span></td></tr>
+                <tr><td class="step">4</td><td>Проверка</td><td><span class="cmd">systemctl status openvswitch</span></td></tr>
+                <tr><td class="step">5</td><td>Править etcnet</td><td><span class="cmd">sed -i "s/OVS_REMOVE=yes/OVS_REMOVE=no/g" /etc/net/ifaces/default/options</span></td></tr>
+                <tr><td class="step">6</td><td>Перезагрузка</td><td><span class="cmd">reboot</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== ALT поднятие физических портов ======================== -->
+    <h2>🐧 ALT Linux — ПОДНЯТИЕ ФИЗИЧЕСКИХ ПОРТОВ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Создать папки</td><td><span class="cmd">mkdir /etc/net/ifaces/ens19</span><br><span class="cmd">mkdir /etc/net/ifaces/ens20</span><br>и т.д. для всех интерфейсов</td></tr>
+                <tr><td class="step">2</td><td>Создать options для ens19</td><td><span class="cmd">echo -e "TYPE=eth\nBOOTPROTO=static" > /etc/net/ifaces/ens19/options</span></td></tr>
+                <tr><td class="step">3</td><td>Создать options для ens20</td><td><span class="cmd">echo -e "TYPE=eth\nBOOTPROTO=static" > /etc/net/ifaces/ens20/options</span></td></tr>
+                <tr><td class="step">4</td><td>Повторить для всех</td><td><span class="cmd">аналогично для ens21, ens22, enp2s1, enp2s29, enp3s12</span></td></tr>
+                <tr><td class="step">5</td><td>Перезапустить network</td><td><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">6</td><td>Проверка</td><td><span class="cmd">ip a</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== sw1-a коммутация ======================== -->
+    <h2>🔌 sw1-a — ТОЧНЫЕ КОМАНДЫ OVS</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Создать bridge</td><td><span class="cmd">ovs-vsctl add-br sw1-a</span></td></tr>
+                <tr><td class="step">2</td><td>Порт к dc-a</td><td><span class="cmd">ovs-vsctl add-port sw1-a ens20 tag=100</span></td></tr>
+                <tr><td class="step">3</td><td>Порт к rtr-a</td><td><span class="cmd">ovs-vsctl add-port sw1-a ens19 trunk=100,200,300</span></td></tr>
+                <tr><td class="step">4</td><td>Порт к sw2-a</td><td><span class="cmd">ovs-vsctl add-port sw1-a ens21 trunk=100,200,300</span></td></tr>
+                <tr><td class="step">5</td><td>Порт к sw2-a</td><td><span class="cmd">ovs-vsctl add-port sw1-a ens22 trunk=100,200,300</span></td></tr>
+                <tr><td class="step">6</td><td>Включить 8021q</td><td><span class="cmd">modprobe 8021q</span><br><span class="cmd">echo "8021q" | tee -a /etc/modules</span></td></tr>
+                <tr><td class="step">7</td><td>Создать папку mgmt</td><td><span class="cmd">mkdir /etc/net/ifaces/mgmt</span></td></tr>
+                <tr><td class="step">8</td><td>Создать options mgmt</td><td><span class="cmd">echo -e "TYPE=internal\nBOOTPROTO=static\nCONFIG_IPV4=yes\nBRIDGE=sw1-a\nVID=300" > /etc/net/ifaces/mgmt/options</span></td></tr>
+                <tr><td class="step">9</td><td>IP mgmt</td><td><span class="cmd">echo "172.20.30.1/24" > /etc/net/ifaces/mgmt/ipv4address</span></td></tr>
+                <tr><td class="step">10</td><td>Шлюз mgmt</td><td><span class="cmd">echo "default via 172.20.30.254" > /etc/net/ifaces/mgmt/ipv4route</span></td></tr>
+                <tr><td class="step">11</td><td>Перезапустить network</td><td><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">12</td><td>Native VLAN</td><td><span class="cmd">ovs-vsctl set port mgmt vlan_mode=native-untagged</span></td></tr>
+                <tr><td class="step">13</td><td>Проверка</td><td><span class="cmd">ovs-vsctl show</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== sw2-a коммутация ======================== -->
+    <h2>🔌 sw2-a — ТОЧНЫЕ КОМАНДЫ OVS</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Создать bridge</td><td><span class="cmd">ovs-vsctl add-br sw2-a</span></td></tr>
+                <tr><td class="step">2</td><td>Порт к cli1-a</td><td><span class="cmd">ovs-vsctl add-port sw2-a ens22 tag=200</span></td></tr>
+                <tr><td class="step">3</td><td>Порт к cli2-a</td><td><span class="cmd">ovs-vsctl add-port sw2-a ens21 tag=200</span></td></tr>
+                <tr><td class="step">4</td><td>Порт к sw1-a</td><td><span class="cmd">ovs-vsctl add-port sw2-a ens19 trunk=100,200,300</span></td></tr>
+                <tr><td class="step">5</td><td>Порт к sw1-a</td><td><span class="cmd">ovs-vsctl add-port sw2-a ens20 trunk=100,200,300</span></td></tr>
+                <tr><td class="step">6</td><td>8021q</td><td><span class="cmd">modprobe 8021q; echo "8021q" >> /etc/modules</span></td></tr>
+                <tr><td class="step">7</td><td>Папка mgmt</td><td><span class="cmd">mkdir /etc/net/ifaces/mgmt</span></td></tr>
+                <tr><td class="step">8</td><td>Options mgmt</td><td><span class="cmd">echo -e "TYPE=internal\nBOOTPROTO=static\nCONFIG_IPV4=yes\nBRIDGE=sw2-a\nVID=300" > /etc/net/ifaces/mgmt/options</span></td></tr>
+                <tr><td class="step">9</td><td>IP mgmt</td><td><span class="cmd">echo "172.20.30.2/24" > /etc/net/ifaces/mgmt/ipv4address</span></td></tr>
+                <tr><td class="step">10</td><td>Шлюз mgmt</td><td><span class="cmd">echo "default via 172.20.30.254" > /etc/net/ifaces/mgmt/ipv4route</span></td></tr>
+                <tr><td class="step">11</td><td>Перезапуск</td><td><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">12</td><td>Native VLAN</td><td><span class="cmd">ovs-vsctl set port mgmt vlan_mode=native-untagged</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== sw1-cod коммутация ======================== -->
+    <h2>🔌 sw1-cod — ТОЧНЫЕ КОМАНДЫ OVS</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Создать bridge</td><td><span class="cmd">ovs-vsctl add-br sw1-cod</span></td></tr>
+                <tr><td class="step">2</td><td>Порт к admin-cod</td><td><span class="cmd">ovs-vsctl add-port sw1-cod enp2s29 tag=300</span></td></tr>
+                <tr><td class="step">3</td><td>Порт к srv2-cod (vlan100)</td><td><span class="cmd">ovs-vsctl add-port sw1-cod enp2s1 tag=100</span></td></tr>
+                <tr><td class="step">4</td><td>Порт к srv2-cod (vlan200)</td><td><span class="cmd">ovs-vsctl add-port sw1-cod enp3s12 tag=200</span></td></tr>
+                <tr><td class="step">5</td><td>Порт к fw-cod</td><td><span class="cmd">ovs-vsctl add-port sw1-cod ens19 trunk=100,200,300,400,500</span></td></tr>
+                <tr><td class="step">6</td><td>Bond к sw2-cod</td><td><span class="cmd">ovs-vsctl add-bond sw1-cod bond0 ens21 ens22 bond_mode=active-backup</span></td></tr>
+                <tr><td class="step">7</td><td>Trunk на bond</td><td><span class="cmd">ovs-vsctl set port bond0 trunk=100,200,300,400,500</span></td></tr>
+                <tr><td class="step">8</td><td>8021q</td><td><span class="cmd">modprobe 8021q; echo "8021q" >> /etc/modules</span></td></tr>
+                <tr><td class="step">9</td><td>Папка mgmt-cod</td><td><span class="cmd">mkdir /etc/net/ifaces/mgmt-cod</span></td></tr>
+                <tr><td class="step">10</td><td>Options mgmt-cod</td><td><span class="cmd">echo -e "TYPE=internal\nBOOTPROTO=static\nCONFIG_IPV4=yes\nBRIDGE=sw1-cod\nVID=300" > /etc/net/ifaces/mgmt-cod/options</span></td></tr>
+                <tr><td class="step">11</td><td>IP mgmt-cod</td><td><span class="cmd">echo "192.168.30.1/24" > /etc/net/ifaces/mgmt-cod/ipv4address</span></td></tr>
+                <tr><td class="step">12</td><td>Шлюз mgmt-cod</td><td><span class="cmd">echo "default via 192.168.30.254" > /etc/net/ifaces/mgmt-cod/ipv4route</span></td></tr>
+                <tr><td class="step">13</td><td>Перезапуск</td><td><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">14</td><td>Native VLAN</td><td><span class="cmd">ovs-vsctl set port mgmt-cod vlan_mode=native-untagged</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== sw2-cod коммутация ======================== -->
+    <h2>🔌 sw2-cod — ТОЧНЫЕ КОМАНДЫ OVS</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Создать bridge</td><td><span class="cmd">ovs-vsctl add-br sw2-cod</span></td></tr>
+                <tr><td class="step">2</td><td>Порт к srv1-cod (vlan100)</td><td><span class="cmd">ovs-vsctl add-port sw2-cod ens21 tag=100</span></td></tr>
+                <tr><td class="step">3</td><td>Порт к srv1-cod (vlan200)</td><td><span class="cmd">ovs-vsctl add-port sw2-cod ens22 tag=200</span></td></tr>
+                <tr><td class="step">4</td><td>Порт к sip-cod</td><td><span class="cmd">ovs-vsctl add-port sw2-cod enp2s29 tag=500</span></td></tr>
+                <tr><td class="step">5</td><td>Порт к cli-cod</td><td><span class="cmd">ovs-vsctl add-port sw2-cod enp3s12 tag=400</span></td></tr>
+                <tr><td class="step">6</td><td>Bond к sw1-cod</td><td><span class="cmd">ovs-vsctl add-bond sw2-cod bond0 ens19 ens20 bond_mode=active-backup</span></td></tr>
+                <tr><td class="step">7</td><td>Trunk на bond</td><td><span class="cmd">ovs-vsctl set port bond0 trunk=100,200,300,400,500</span></td></tr>
+                <tr><td class="step">8</td><td>8021q</td><td><span class="cmd">modprobe 8021q; echo "8021q" >> /etc/modules</span></td></tr>
+                <tr><td class="step">9</td><td>Папка mgmt-cod</td><td><span class="cmd">mkdir /etc/net/ifaces/mgmt-cod</span></td></tr>
+                <tr><td class="step">10</td><td>Options mgmt-cod</td><td><span class="cmd">echo -e "TYPE=internal\nBOOTPROTO=static\nCONFIG_IPV4=yes\nBRIDGE=sw2-cod\nVID=300" > /etc/net/ifaces/mgmt-cod/options</span></td></tr>
+                <tr><td class="step">11</td><td>IP mgmt-cod</td><td><span class="cmd">echo "192.168.30.2/24" > /etc/net/ifaces/mgmt-cod/ipv4address</span></td></tr>
+                <tr><td class="step">12</td><td>Шлюз mgmt-cod</td><td><span class="cmd">echo "default via 192.168.30.254" > /etc/net/ifaces/mgmt-cod/ipv4route</span></td></tr>
+                <tr><td class="step">13</td><td>Перезапуск</td><td><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">14</td><td>Native VLAN</td><td><span class="cmd">ovs-vsctl set port mgmt-cod vlan_mode=native-untagged</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== Клиенты NetworkManager ======================== -->
+    <h2>💻 КЛИЕНТЫ — ТОЧНЫЕ НАСТРОЙКИ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда/настройка</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Открыть ЦУС</td><td><span class="cmd">acc</span></td></tr>
+                <tr><td class="step">2</td><td>Перейти в Ethernet-интерфейсы</td><td>Выбрать раздел</td></tr>
+                <tr><td class="step">3</td><td>Нажать F4</td><td>Ввести полное имя хоста</td></tr>
+                <tr><td class="step">4</td><td>Выбрать режим</td><td><span class="cmd">NetworkManager (native)</span></td></tr>
+                <tr><td class="step">5</td><td>Закрыть ЦУС</td><td>-</td></tr>
+                <tr><td class="step">6</td><td>Открыть Настройки → Сеть</td><td>Обычные настройки системы</td></tr>
+                <tr><td class="step">7</td><td>Настройка cli1-a</td><td>IP: <span class="cmd">172.20.20.10/24</span>, шлюз: <span class="cmd">172.20.20.254</span>, DNS: <span class="cmd">172.20.10.10</span></td></tr>
+                <tr><td class="step">8</td><td>Настройка cli2-a</td><td>IP: <span class="cmd">172.20.20.11/24</span>, шлюз: <span class="cmd">172.20.20.254</span>, DNS: <span class="cmd">172.20.10.10</span></td></tr>
+                <tr><td class="step">9</td><td>Настройка cli-cod</td><td>IP: <span class="cmd">192.168.40.10/24</span>, шлюз: <span class="cmd">192.168.40.254</span>, DNS: <span class="cmd">192.168.10.1</span></td></tr>
+                <tr><td class="step">10</td><td>Настройка admin-cod</td><td>IP: <span class="cmd">192.168.30.10/24</span>, шлюз: <span class="cmd">192.168.30.254</span>, DNS: <span class="cmd">192.168.10.1</span></td></tr>
+                <tr><td class="step">11</td><td>Применить</td><td>Нажать кнопку "Применить"</td></tr>
+                <tr><td class="step">12</td><td>Проверка</td><td><span class="cmd">ip a</span><br><span class="cmd">ping 8.8.8.8</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== DNS для офиса (dc-a) ======================== -->
+    <h2>📡 dc-a — ТОЧНЫЕ КОМАНДЫ (Samba DC + DNS)</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка пакетов</td><td><span class="cmd">apt-get update && apt-get install -y task-samba-dc bind bind-utils</span></td></tr>
+                <tr><td class="step">2</td><td>Закомментировать local.conf</td><td><span class="cmd">sed -i 's/^/#/' /etc/bind/local.conf</span></td></tr>
+                <tr><td class="step">3</td><td>Отключить chroot</td><td><span class="cmd">control bind-chroot disabled</span></td></tr>
+                <tr><td class="step">4</td><td>Настроить KRB5RCACHETYPE</td><td><span class="cmd">echo 'KRB5RCACHETYPE="none"' >> /etc/sysconfig/bind</span></td></tr>
+                <tr><td class="step">5</td><td>Подключить BIND_DLZ</td><td><span class="cmd">echo 'include "/var/lib/samba/bind-dns/named.conf";' >> /etc/bind/named.conf</span></td></tr>
+                <tr><td class="step">6</td><td>Редактировать options.conf</td><td><span class="cmd">vi /etc/bind/options.conf</span><br>Вставить в секцию options { ... }:</td></tr>
+                <tr><td colspan="2">Содержимое options.conf</td><td><span class="config">options {
+    directory "/var/lib/bind";
+    tkey-gssapi-keytab "/var/lib/samba/bind-dns/dns.keytab";
+    minimal-responses yes;
+    listen-on { 127.0.0.1; 172.20.10.10; };
+    allow-query { 127.0.0.0/8; 172.20.0.0/16; };
+    allow-recursion { 127.0.0.0/8; 172.20.0.0/16; };
+    forwarders { 77.88.8.8; 77.88.8.1; };
+    forward first;
+};
+logging {
+    category lame-servers { null; };
+};</span></td></tr>
+                <tr><td class="step">7</td><td>Удалить старые конфиги Samba</td><td><span class="cmd">rm -f /etc/samba/smb.conf</span><br><span class="cmd">rm -rf /var/cache/samba</span></td></tr>
+                <tr><td class="step">8</td><td>Создать папку sysvol</td><td><span class="cmd">mkdir -p /var/lib/samba/sysvol</span></td></tr>
+                <tr><td class="step">9</td><td>Провижен домена</td><td><span class="cmd">samba-tool domain provision</span></td></tr>
+                <tr><td class="step">10</td><td>Ответы на вопросы provision</td><td>Realm: <span class="cmd">OFFICE.SSA2026.REGION</span><br>Domain: <span class="cmd">office.ssa2026.region</span><br>Server Role: <span class="cmd">dc</span><br>DNS Backend: <span class="cmd">BIND9_DLZ</span><br>Administrator password: <span class="cmd">P@ssw0rd</span></td></tr>
+                <tr><td class="step">11</td><td>Включить Samba</td><td><span class="cmd">systemctl enable --now samba</span></td></tr>
+                <tr><td class="step">12</td><td>Включить Bind</td><td><span class="cmd">systemctl enable --now bind</span></td></tr>
+                <tr><td class="step">13</td><td>Скопировать krb5.conf</td><td><span class="cmd">cp /var/lib/samba/private/krb5.conf /etc/krb5.conf</span></td></tr>
+                <tr><td class="step">14</td><td>Перезапустить Samba</td><td><span class="cmd">systemctl restart samba</span></td></tr>
+                <tr><td class="step">15</td><td>Проверка</td><td><span class="cmd">samba-tool domain info 127.0.0.1</span></td></tr>
+                <tr><td class="step">16</td><td>Настроить resolv.conf</td><td><span class="cmd">echo -e "search office.ssa2026.region\nnameserver 127.0.0.1" > /etc/net/ifaces/ens19/resolv.conf</span><br><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">17</td><td>Добавить A-запись rtr-a (vlan100)</td><td><span class="cmd">samba-tool dns add 127.0.0.1 office.ssa2026.region rtr-a A 172.20.10.254 -U administrator</span></td></tr>
+                <tr><td class="step">18</td><td>Добавить A-запись rtr-a (vlan200)</td><td><span class="cmd">samba-tool dns add 127.0.0.1 office.ssa2026.region rtr-a A 172.20.20.254 -U administrator</span></td></tr>
+                <tr><td class="step">19</td><td>Добавить A-запись rtr-a (vlan300)</td><td><span class="cmd">samba-tool dns add 127.0.0.1 office.ssa2026.region rtr-a A 172.20.30.254 -U administrator</span></td></tr>
+                <tr><td class="step">20</td><td>Добавить A-запись sw1-a</td><td><span class="cmd">samba-tool dns add 127.0.0.1 office.ssa2026.region sw1-a A 172.20.30.1 -U administrator</span></td></tr>
+                <tr><td class="step">21</td><td>Добавить A-запись sw2-a</td><td><span class="cmd">samba-tool dns add 127.0.0.1 office.ssa2026.region sw2-a A 172.20.30.2 -U administrator</span></td></tr>
+                <tr><td class="step">22</td><td>Добавить A-запись dc-a</td><td><span class="cmd">samba-tool dns add 127.0.0.1 office.ssa2026.region dc-a A 172.20.10.10 -U administrator</span></td></tr>
+                <tr><td class="step">23</td><td>Создать обратную зону</td><td>В <span class="file">/etc/bind/local.conf</span> добавить:</td></tr>
+                <tr><td colspan="2">Содержимое для обратной зоны</td><td><span class="config">zone "20.172.in-addr.arpa" {
+    type master;
+    file "/etc/bind/zone/20.172.in-addr.arpa";
+};</span></td></tr>
+                <tr><td class="step">24</td><td>Создать файл обратной зоны</td><td><span class="cmd">cp /etc/bind/zone/localhost /etc/bind/zone/20.172.in-addr.arpa</span><br><span class="cmd">chown root:named /etc/bind/zone/20.172.in-addr.arpa</span></td></tr>
+                <tr><td class="step">25</td><td>Редактировать обратную зону</td><td><span class="cmd">vi /etc/bind/zone/20.172.in-addr.arpa</span><br>Добавить PTR записи:</td></tr>
+                <tr><td colspan="2">Содержимое обратной зоны</td><td><span class="config">$TTL 86400
+@   IN  SOA dc-a.office.ssa2026.region. root.office.ssa2026.region. (
+    2026021501   ; serial
+    3600         ; refresh
+    1800         ; retry
+    604800       ; expire
+    86400 )      ; minimum
+)
+    IN  NS  dc-a.office.ssa2026.region.
+
+1.30.20.172.in-addr.arpa. IN PTR sw1-a.office.ssa2026.region.
+2.30.20.172.in-addr.arpa. IN PTR sw2-a.office.ssa2026.region.
+10.10.20.172.in-addr.arpa. IN PTR dc-a.office.ssa2026.region.
+254.10.20.172.in-addr.arpa. IN PTR rtr-a.office.ssa2026.region.
+254.20.20.172.in-addr.arpa. IN PTR rtr-a.office.ssa2026.region.
+254.30.20.172.in-addr.arpa. IN PTR rtr-a.office.ssa2026.region.</span></td></tr>
+                <tr><td class="step">26</td><td>Перезапустить bind</td><td><span class="cmd">systemctl restart bind</span></td></tr>
+                <tr><td class="step">27</td><td>Проверка PTR</td><td><span class="cmd">nslookup 172.20.30.1 127.0.0.1</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== DNS для ЦОД (srv1-cod) ======================== -->
+    <h2>📡 srv1-cod — ТОЧНЫЕ КОМАНДЫ DNS</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка Bind</td><td><span class="cmd">apt-get install -y bind bind-utils</span></td></tr>
+                <tr><td class="step">2</td><td>Редактировать options.conf</td><td><span class="cmd">vi /etc/bind/options.conf</span><br>В секцию options добавить:</td></tr>
+                <tr><td colspan="2">Содержимое options.conf</td><td><span class="config">listen-on { 127.0.0.1; 192.168.10.1; };
+allow-query { 127.0.0.0/8; 192.168.0.0/16; };
+allow-recursion { 127.0.0.0/8; 192.168.0.0/16; };
+forwarders { 77.88.8.8; 77.88.8.1; };
+forward first;</span></td></tr>
+                <tr><td class="step">3</td><td>Редактировать local.conf</td><td><span class="cmd">vi /etc/bind/local.conf</span><br>Добавить:</td></tr>
+                <tr><td colspan="2">Содержимое local.conf</td><td><span class="config">zone "cod.ssa2026.region" {
+    type master;
+    file "/etc/bind/zone/cod.ssa2026.region";
+};
+
+zone "168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/zone/168.192.in-addr.arpa";
+};</span></td></tr>
+                <tr><td class="step">4</td><td>Скопировать шаблон прямой зоны</td><td><span class="cmd">cp /etc/bind/zone/localhost /etc/bind/zone/cod.ssa2026.region</span><br><span class="cmd">chown root:named /etc/bind/zone/cod.ssa2026.region</span></td></tr>
+                <tr><td class="step">5</td><td>Редактировать прямую зону</td><td><span class="cmd">vi /etc/bind/zone/cod.ssa2026.region</span><br>Содержимое:</td></tr>
+                <tr><td colspan="2">Файл прямой зоны cod.ssa2026.region</td><td><span class="config">$TTL 86400
+@   IN  SOA srv1-cod.cod.ssa2026.region. root.cod.ssa2026.region. (
+    2026021501   ; serial
+    3600         ; refresh
+    1800         ; retry
+    604800       ; expire
+    86400 )      ; minimum
+)
+    IN  NS  srv1-cod.cod.ssa2026.region.
+
+srv1-cod    IN A    192.168.10.1
+srv2-cod    IN A    192.168.20.2
+sw1-cod     IN A    192.168.30.1
+sw2-cod     IN A    192.168.30.2
+fw-cod      IN A    172.16.1.2
+rtr-cod     IN A    178.207.179.4
+rtr-cod     IN A    172.16.1.1
+rtr-cod     IN A    10.10.10.1
+cli-cod     IN A    192.168.40.10
+admin-cod   IN A    192.168.30.10
+sip-cod     IN A    192.168.50.50</span></td></tr>
+                <tr><td class="step">6</td><td>Скопировать шаблон обратной зоны</td><td><span class="cmd">cp /etc/bind/zone/localhost /etc/bind/zone/168.192.in-addr.arpa</span><br><span class="cmd">chown root:named /etc/bind/zone/168.192.in-addr.arpa</span></td></tr>
+                <tr><td class="step">7</td><td>Редактировать обратную зону</td><td><span class="cmd">vi /etc/bind/zone/168.192.in-addr.arpa</span><br>Содержимое:</td></tr>
+                <tr><td colspan="2">Файл обратной зоны 168.192.in-addr.arpa</td><td><span class="config">$TTL 86400
+@   IN  SOA srv1-cod.cod.ssa2026.region. root.cod.ssa2026.region. (
+    2026021501   ; serial
+    3600         ; refresh
+    1800         ; retry
+    604800       ; expire
+    86400 )      ; minimum
+)
+    IN  NS  srv1-cod.cod.ssa2026.region.
+
+1.10.168.192.in-addr.arpa.  IN PTR srv1-cod.cod.ssa2026.region.
+2.20.168.192.in-addr.arpa.  IN PTR srv2-cod.cod.ssa2026.region.
+1.30.168.192.in-addr.arpa.  IN PTR sw1-cod.cod.ssa2026.region.
+2.30.168.192.in-addr.arpa.  IN PTR sw2-cod.cod.ssa2026.region.
+2.16.172.in-addr.arpa.      IN PTR fw-cod.cod.ssa2026.region.
+1.16.172.in-addr.arpa.      IN PTR rtr-cod.cod.ssa2026.region.
+1.10.10.in-addr.arpa.       IN PTR rtr-cod.cod.ssa2026.region.
+10.40.168.192.in-addr.arpa. IN PTR cli-cod.cod.ssa2026.region.
+10.30.168.192.in-addr.arpa. IN PTR admin-cod.cod.ssa2026.region.
+50.50.168.192.in-addr.arpa. IN PTR sip-cod.cod.ssa2026.region.</span></td></tr>
+                <tr><td class="step">8</td><td>Включить Bind</td><td><span class="cmd">systemctl enable --now bind</span></td></tr>
+                <tr><td class="step">9</td><td>Настроить resolv.conf для srv1-cod</td><td><span class="cmd">echo -e "search cod.ssa2026.region\nnameserver 127.0.0.1" > /etc/net/ifaces/ens19/resolv.conf</span><br><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">10</td><td>Проверка</td><td><span class="cmd">nslookup srv1-cod.cod.ssa2026.region 127.0.0.1</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== DNS на остальных ALT ======================== -->
+    <h2>📡 DNS на остальных ALT — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Машина</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>sw1-a, sw2-a</td><td><span class="cmd">echo -e "search office.ssa2026.region\nnameserver 172.20.10.10" > /etc/net/ifaces/mgmt/resolv.conf</span><br><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">2</td><td>sw1-cod, sw2-cod</td><td><span class="cmd">echo -e "search cod.ssa2026.region\nnameserver 192.168.10.1" > /etc/net/ifaces/mgmt-cod/resolv.conf</span><br><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">3</td><td>srv2-cod</td><td><span class="cmd">echo -e "search cod.ssa2026.region\nnameserver 192.168.10.1" > /etc/net/ifaces/ens20/resolv.conf</span><br><span class="cmd">systemctl restart network</span></td></tr>
+                <tr><td class="step">4</td><td>Проверка офис</td><td><span class="cmd">ping sw1-a.office.ssa2026.region</span></td></tr>
+                <tr><td class="step">5</td><td>Проверка ЦОД</td><td><span class="cmd">ping sw1-cod.cod.ssa2026.region</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== RADIUS ======================== -->
+    <h2>🔐 RADIUS на srv1-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка</td><td><span class="cmd">apt-get install -y freeradius freeradius-utils</span></td></tr>
+                <tr><td class="step">2</td><td>Включить</td><td><span class="cmd">systemctl enable --now radiusd</span></td></tr>
+                <tr><td class="step">3</td><td>Добавить клиента</td><td><span class="cmd">vi /etc/raddb/clients.conf</span><br>Добавить в конец файла:</td></tr>
+                <tr><td colspan="2">Содержимое для clients.conf</td><td><span class="config">client rtr-cod {
+    ipaddr = 172.16.1.1
+    secret = P@ssw0rd
+    shortname = rtr-cod
+}</span></td></tr>
+                <tr><td class="step">4</td><td>Добавить пользователя</td><td><span class="cmd">vi /etc/raddb/users</span><br>Добавить в конец файла:</td></tr>
+                <tr><td colspan="2">Содержимое для users</td><td><span class="config">netuser  Cleartext-Password := "P@ssw0rd"</span></td></tr>
+                <tr><td class="step">5</td><td>Перезапуск</td><td><span class="cmd">systemctl restart radiusd</span></td></tr>
+                <tr><td class="step">6</td><td>Проверка</td><td><span class="cmd">radtest netuser P@ssw0rd 127.0.0.1 0 testing123</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== NTP на всех ALT ======================== -->
+    <h2>⏰ NTP на всех ALT — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Часовой пояс</td><td><span class="cmd">timedatectl set-timezone Europe/Moscow</span></td></tr>
+                <tr><td class="step">2</td><td>Добавить NTP сервер</td><td><span class="cmd">echo "server 100.100.100.100 iburst" >> /etc/chrony.conf</span></td></tr>
+                <tr><td class="step">3</td><td>Перезапустить chronyd</td><td><span class="cmd">systemctl restart chronyd</span></td></tr>
+                <tr><td class="step">4</td><td>Проверка</td><td><span class="cmd">chronyc tracking</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== FreePBX ======================== -->
+    <h2>📞 FreePBX на sip-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда/действие</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Настройка сети</td><td><span class="cmd">vi /etc/sysconfig/network-scripts/ifcfg-eth0</span><br>Содержимое:</td></tr>
+                <tr><td colspan="2">ifcfg-eth0</td><td><span class="config">DEVICE=eth0
+BOOTPROTO=static
+IPADDR=192.168.50.50
+NETMASK=255.255.255.0
+GATEWAY=192.168.50.254
+ONBOOT=yes</span></td></tr>
+                <tr><td class="step">2</td><td>Перезагрузка</td><td><span class="cmd">reboot</span></td></tr>
+                <tr><td class="step">3</td><td>Проверка сети</td><td><span class="cmd">ip a</span><br><span class="cmd">ping 192.168.50.254</span></td></tr>
+                <tr><td class="step">4</td><td>Вход в веб</td><td><span class="cmd">http://192.168.50.50</span> (с admin-cod)</td></tr>
+                <tr><td class="step">5</td><td>Создание админа FreePBX</td><td>Следовать мастеру установки</td></tr>
+                <tr><td class="step">6</td><td>Вход в админку</td><td>FreePBX Administration</td></tr>
+                <tr><td class="step">7</td><td>Смена SIP драйвера</td><td>Settings → Advanced Settings → SIP Channel Driver = <span class="cmd">chan_sip</span> → Submit</td></tr>
+                <tr><td class="step">8</td><td>Смена порта</td><td>Settings → Asterisk SIP Settings → Bind Port = <span class="cmd">5060</span> → Submit</td></tr>
+                <tr><td class="step">9</td><td>Применить конфиг</td><td>Apply Config → перезагрузить ВМ</td></tr>
+                <tr><td class="step">10</td><td>Создание внутренних номеров</td><td>Applications → Extensions → Add Extension → SIP Extension</td></tr>
+                <tr><td class="step">11</td><td>Параметры номера 101</td><td>User Extension: <span class="cmd">101</span>, Display Name: <span class="cmd">admin-cod</span>, Secret: <span class="cmd">P@ssw0rd</span></td></tr>
+                <tr><td class="step">12</td><td>Параметры номера 102</td><td>User Extension: <span class="cmd">102</span>, Display Name: <span class="cmd">cli-cod</span>, Secret: <span class="cmd">P@ssw0rd</span></td></tr>
+                <tr><td class="step">13</td><td>Параметры номера 201</td><td>User Extension: <span class="cmd">201</span>, Display Name: <span class="cmd">cli1-a</span>, Secret: <span class="cmd">P@ssw0rd</span></td></tr>
+                <tr><td class="step">14</td><td>Параметры номера 202</td><td>User Extension: <span class="cmd">202</span>, Display Name: <span class="cmd">cli2-a</span>, Secret: <span class="cmd">P@ssw0rd</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== PostgreSQL ======================== -->
+    <h2>🗄️ PostgreSQL на srv2-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка</td><td><span class="cmd">apt-get install -y postgresql17-server</span></td></tr>
+                <tr><td class="step">2</td><td>Инициализация</td><td><span class="cmd">/etc/init.d/postgresql initdb</span></td></tr>
+                <tr><td class="step">3</td><td>Включить</td><td><span class="cmd">systemctl enable --now postgresql</span></td></tr>
+                <tr><td class="step">4</td><td>Разрешить удаленный доступ</td><td><span class="cmd">echo "listen_addresses = '*'" >> /var/lib/pgsql/data/postgresql.conf</span></td></tr>
+                <tr><td class="step">5</td><td>Настроить pg_hba.conf</td><td><span class="cmd">echo "host    all             all             192.168.0.0/16          md5" >> /var/lib/pgsql/data/pg_hba.conf</span></td></tr>
+                <tr><td class="step">6</td><td>Перезапуск</td><td><span class="cmd">systemctl restart postgresql</span></td></tr>
+                <tr><td class="step">7</td><td>Создать суперпользователя</td><td><span class="cmd">createuser -U postgres --superuser --encrypted --pwprompt superadmin</span><br>Пароль: <span class="cmd">P@ssw0rdSQL</span></td></tr>
+                <tr><td class="step">8</td><td>Создать базу</td><td><span class="cmd">createdb -U postgres -O superadmin superadmin</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== iSCSI таргет ======================== -->
+    <h2>💾 iSCSI таргет на srv2-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка</td><td><span class="cmd">apt-get install -y scsitarget-utils</span></td></tr>
+                <tr><td class="step">2</td><td>Включить</td><td><span class="cmd">systemctl enable --now tgt</span></td></tr>
+                <tr><td class="step">3</td><td>Посмотреть диски</td><td><span class="cmd">lsblk</span> (определить диск, например /dev/sda)</td></tr>
+                <tr><td class="step">4</td><td>Настроить targets.conf</td><td><span class="cmd">vi /etc/tgt/targets.conf</span><br>Добавить в конец файла:</td></tr>
+                <tr><td colspan="2">Содержимое targets.conf</td><td><span class="config"><target iqn.2025-02.cod.ssa2026.region:srv2-cod:lvm>
+    backing-store /dev/sda
+    initiator-address 192.168.20.1
+    incominguser srv1-cod P@ssw0rdISCSI
+</target></span></td></tr>
+                <tr><td class="step">5</td><td>Перезапустить</td><td><span class="cmd">systemctl restart tgt</span></td></tr>
+                <tr><td class="step">6</td><td>Проверка</td><td><span class="cmd">tgtadm --lld iscsi --op show --mode target</span></td></tr>
+                <tr><td class="step">7</td><td>Настроить LVM filter</td><td><span class="cmd">echo 'filter = [ "r|sd.*|" ]' >> /etc/lvm/lvm.conf</span> (в секции devices)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== iSCSI инициатор ======================== -->
+    <h2>💾 iSCSI инициатор на srv1-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка</td><td><span class="cmd">apt-get install -y open-iscsi</span></td></tr>
+                <tr><td class="step">2</td><td>Включить</td><td><span class="cmd">systemctl enable --now iscsid</span></td></tr>
+                <tr><td class="step">3</td><td>Обнаружение target</td><td><span class="cmd">iscsiadm -m discovery -t sendtargets -p 192.168.20.2</span></td></tr>
+                <tr><td class="step">4</td><td>Подключение</td><td><span class="cmd">iscsiadm -m node --login</span></td></tr>
+                <tr><td class="step">5</td><td>Настройка автоматического запуска</td><td><span class="cmd">sed -i 's/node.startup = manual/node.startup = automatic/' /etc/iscsi/iscsid.conf</span></td></tr>
+                <tr><td class="step">6</td><td>Перезагрузка</td><td><span class="cmd">reboot</span></td></tr>
+                <tr><td class="step">7</td><td>Проверка</td><td><span class="cmd">lsblk</span> (должен появиться новый диск, например sdb)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== LVM ======================== -->
+    <h2>💿 LVM на srv1-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Определить диск</td><td><span class="cmd">lsblk</span> (диск sdb)</td></tr>
+                <tr><td class="step">2</td><td>Создать PV</td><td><span class="cmd">pvcreate /dev/sdb</span></td></tr>
+                <tr><td class="step">3</td><td>Создать VG</td><td><span class="cmd">vgcreate VG /dev/sdb</span></td></tr>
+                <tr><td class="step">4</td><td>Создать LV</td><td><span class="cmd">lvcreate -l 100%FREE -n DATA VG</span></td></tr>
+                <tr><td class="step">5</td><td>Проверить LV</td><td><span class="cmd">lvdisplay</span></td></tr>
+                <tr><td class="step">6</td><td>Создать ФС</td><td><span class="cmd">mkfs.xfs /dev/VG/DATA</span></td></tr>
+                <tr><td class="step">7</td><td>Создать папку</td><td><span class="cmd">mkdir /opt/data</span></td></tr>
+                <tr><td class="step">8</td><td>Добавить в fstab</td><td><span class="cmd">echo "/dev/VG/DATA /opt/data xfs defaults 0 0" >> /etc/fstab</span></td></tr>
+                <tr><td class="step">9</td><td>Примонтировать</td><td><span class="cmd">mount -av</span></td></tr>
+                <tr><td class="step">10</td><td>Проверить</td><td><span class="cmd">df -h</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== NFS сервер ======================== -->
+    <h2>📁 NFS сервер на srv1-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка</td><td><span class="cmd">apt-get install -y nfs-server nfs-utils</span></td></tr>
+                <tr><td class="step">2</td><td>Права на папку</td><td><span class="cmd">chmod 777 /opt/data</span></td></tr>
+                <tr><td class="step">3</td><td>Редактировать exports</td><td><span class="cmd">echo "/opt/data 192.168.0.0/16(rw,sync,no_subtree_check)" >> /etc/exports</span></td></tr>
+                <tr><td class="step">4</td><td>Экспортировать</td><td><span class="cmd">exportfs -arv</span></td></tr>
+                <tr><td class="step">5</td><td>Запустить NFS</td><td><span class="cmd">systemctl enable --now nfs-server</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== NFS клиент ======================== -->
+    <h2>📁 NFS клиент на admin-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка</td><td><span class="cmd">apt-get install -y nfs-utils nfs-clients</span></td></tr>
+                <tr><td class="step">2</td><td>Создать папку</td><td><span class="cmd">mkdir /mnt/nfs</span></td></tr>
+                <tr><td class="step">3</td><td>Права</td><td><span class="cmd">chmod 777 /mnt/nfs</span></td></tr>
+                <tr><td class="step">4</td><td>Добавить в fstab</td><td><span class="cmd">echo "srv1-cod.cod.ssa2026.region:/opt/data /mnt/nfs nfs defaults 0 0" >> /etc/fstab</span></td></tr>
+                <tr><td class="step">5</td><td>Примонтировать</td><td><span class="cmd">mount -av</span></td></tr>
+                <tr><td class="step">6</td><td>Проверить</td><td><span class="cmd">df -h</span></td></tr>
+                <tr><td class="step">7</td><td>Тест записи</td><td><span class="cmd">touch /mnt/nfs/test.txt</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== Zabbix сервер ======================== -->
+    <h2>📊 Zabbix сервер на srv1-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка Apache и PHP</td><td><span class="cmd">apt-get install -y apache2 apache2-mod_{php8.2,ssl} php8.2 php8.2-{mbstring,sockets,gd,xmlreader,pgsql,ldap,openssl}</span></td></tr>
+                <tr><td class="step">2</td><td>Включить Apache</td><td><span class="cmd">systemctl enable --now httpd2</span></td></tr>
+                <tr><td class="step">3</td><td>Настроить php.ini</td><td><span class="cmd">sed -i 's/post_max_size = .*/post_max_size = 16M/' /etc/php/8.2/apache2-mod_php/php.ini</span><br><span class="cmd">sed -i 's/max_execution_time = .*/max_execution_time = 300/' /etc/php/8.2/apache2-mod_php/php.ini</span><br><span class="cmd">sed -i 's/max_input_time = .*/max_input_time = 300/' /etc/php/8.2/apache2-mod_php/php.ini</span><br><span class="cmd">echo "date.timezone = Europe/Moscow" >> /etc/php/8.2/apache2-mod_php/php.ini</span></td></tr>
+                <tr><td class="step">4</td><td>Установка Zabbix сервера</td><td><span class="cmd">apt-get install -y zabbix-server-pgsql zabbix-phpfrontend-{apache2,php8.2}</span></td></tr>
+                <tr><td class="step">5</td><td>Создать пользователя Zabbix в БД</td><td><span class="cmd">sudo -u postgres createuser --no-superuser --no-createdb --no-createrole --encrypted --pwprompt zabbix_user</span><br>Пароль: <span class="cmd">P@ssw0rdZabbix</span></td></tr>
+                <tr><td class="step">6</td><td>Создать базу Zabbix</td><td><span class="cmd">sudo -u postgres createdb -O zabbix_user zabbix</span></td></tr>
+                <tr><td class="step">7</td><td>Импортировать схемы</td><td><span class="cmd">sudo -u postgres psql -U zabbix_user -f /usr/share/doc/zabbix-common-database-pgsql-*/schema.sql zabbix</span><br><span class="cmd">sudo -u postgres psql -U zabbix_user -f /usr/share/doc/zabbix-common-database-pgsql-*/images.sql zabbix</span><br><span class="cmd">sudo -u postgres psql -U zabbix_user -f /usr/share/doc/zabbix-common-database-pgsql-*/data.sql zabbix</span></td></tr>
+                <tr><td class="step">8</td><td>Настроить zabbix_server.conf</td><td><span class="cmd">echo "DBHost=srv2-cod.cod.ssa2026.region" >> /etc/zabbix/zabbix_server.conf</span><br><span class="cmd">echo "DBName=zabbix" >> /etc/zabbix/zabbix_server.conf</span><br><span class="cmd">echo "DBUser=zabbix_user" >> /etc/zabbix/zabbix_server.conf</span><br><span class="cmd">echo "DBPassword=P@ssw0rdZabbix" >> /etc/zabbix/zabbix_server.conf</span></td></tr>
+                <tr><td class="step">9</td><td>Запустить Zabbix сервер</td><td><span class="cmd">systemctl enable --now zabbix_pgsql</span></td></tr>
+                <tr><td class="step">10</td><td>Создать виртуальный хост</td><td><span class="cmd">vi /etc/httpd/conf/sites-available/zabbix.conf</span><br>Содержимое:</td></tr>
+                <tr><td colspan="2">zabbix.conf</td><td><span class="config"><VirtualHost *:443>
+    ServerName srv1-cod.cod.ssa2026.region
+    DocumentRoot /var/www/webapps/zabbix
+    SSLEngine on
+    SSLCertificateFile /var/lib/ssl/certs/monitoring.crt
+    SSLCertificateKeyFile /var/lib/ssl/private/monitoring.key
+    <Directory "/var/www/webapps/zabbix">
+        Options FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost></span></td></tr>
+                <tr><td class="step">11</td><td>Скопировать сертификаты</td><td><span class="cmd">cp /var/ca/newcerts/monitoring.crt /var/lib/ssl/certs/</span><br><span class="cmd">cp /var/ca/newcerts/monitoring.key /var/lib/ssl/private/</span></td></tr>
+                <tr><td class="step">12</td><td>Включить сайт</td><td><span class="cmd">ln -s /etc/httpd/conf/sites-available/zabbix.conf /etc/httpd/conf/sites-enabled/</span></td></tr>
+                <tr><td class="step">13</td><td>Включить модули</td><td><span class="cmd">a2enmod ssl rewrite</span><br><span class="cmd">a2enport https</span></td></tr>
+                <tr><td class="step">14</td><td>Проверить конфиг</td><td><span class="cmd">apachectl -t</span></td></tr>
+                <tr><td class="step">15</td><td>Назначить права</td><td><span class="cmd">chown -R apache2:apache2 /var/www/webapps/zabbix</span></td></tr>
+                <tr><td class="step">16</td><td>Перезапустить Apache</td><td><span class="cmd">systemctl restart httpd2</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== Zabbix агенты ======================== -->
+    <h2>📊 Zabbix агенты — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка агента</td><td><span class="cmd">apt-get install -y zabbix-agent</span></td></tr>
+                <tr><td class="step">2</td><td>Настроить конфиг</td><td><span class="cmd">sed -i 's/^Server=.*/Server=192.168.10.1/' /etc/zabbix/zabbix_agentd.conf</span><br><span class="cmd">sed -i 's/^ServerActive=.*/ServerActive=192.168.10.1/' /etc/zabbix/zabbix_agentd.conf</span><br><span class="cmd">sed -i 's/^Hostname=.*/Hostname=ПОЛНОЕ_ИМЯ/' /etc/zabbix/zabbix_agentd.conf</span></td></tr>
+                <tr><td class="step">3</td><td>Включить агент</td><td><span class="cmd">systemctl enable --now zabbix_agentd</span></td></tr>
+                <tr><td class="step">4</td><td>Проверить статус</td><td><span class="cmd">systemctl status zabbix_agentd</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== УЦ и сертификаты ======================== -->
+    <h2>🔑 УЦ на srv1-cod — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Создать директорию</td><td><span class="cmd">mkdir /var/ca && cd /var/ca</span></td></tr>
+                <tr><td class="step">2</td><td>Создать структуру</td><td><span class="cmd">mkdir certs crl newcerts private</span><br><span class="cmd">touch index.txt serial crlnumber</span><br><span class="cmd">echo 01 > serial</span><br><span class="cmd">echo 01 > crlnumber</span></td></tr>
+                <tr><td class="step">3</td><td>Создать ключ УЦ</td><td><span class="cmd">openssl genrsa -out private/cakey.pem</span></td></tr>
+                <tr><td class="step">4</td><td>Создать запрос УЦ</td><td><span class="cmd">openssl req -new -key private/cakey.pem -out cacert.csr</span><br>Common Name: <span class="cmd">COD CA</span></td></tr>
+                <tr><td class="step">5</td><td>Подписать сертификат УЦ</td><td><span class="cmd">openssl ca -selfsign -in cacert.csr -out cacert.pem -keyfile private/cakey.pem -days 1825 -config /etc/openssl/openssl.cnf</span></td></tr>
+                <tr><td class="step">6</td><td>Создать ключ для monitoring</td><td><span class="cmd">openssl genrsa -out newcerts/monitoring.key</span></td></tr>
+                <tr><td class="step">7</td><td>Создать запрос</td><td><span class="cmd">openssl req -new -key newcerts/monitoring.key -out newcerts/monitoring.csr</span><br>Common Name: <span class="cmd">srv1-cod.cod.ssa2026.region</span></td></tr>
+                <tr><td class="step">8</td><td>Создать файл расширений</td><td><span class="cmd">cat > monitoring.ext << EOF</span><br><span class="config">authorityKeyIdentifier=keyid,issuer
+basicConstraints=CA:FALSE
+subjectAltName=@alt_names
+[alt_names]
+DNS.1=srv1-cod.cod.ssa2026.region
+DNS.2=monitoring.cod.ssa2026.region
+IP.1=192.168.10.1</span><br><span class="cmd">EOF</span></td></tr>
+                <tr><td class="step">9</td><td>Подписать сертификат</td><td><span class="cmd">openssl x509 -req -CA cacert.pem -CAkey private/cakey.pem -in newcerts/monitoring.csr -out newcerts/monitoring.crt -days 365 -CAcreateserial -extfile monitoring.ext</span></td></tr>
+                <tr><td class="step">10</td><td>Проверить сертификат</td><td><span class="cmd">openssl x509 -in newcerts/monitoring.crt -text -noout</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== Установка корневого сертификата ======================== -->
+    <h2>🔑 Установка корневого сертификата на клиенты</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Машина</th><th>Точная команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>admin-cod</td><td><span class="cmd">scp root@srv1-cod.cod.ssa2026.region:/var/ca/cacert.pem /etc/pki/ca-trust/source/anchors/ca.crt</span><br><span class="cmd">update-ca-trust</span></td></tr>
+                <tr><td class="step">2</td><td>cli-cod</td><td><span class="cmd">scp root@srv1-cod.cod.ssa2026.region:/var/ca/cacert.pem /etc/pki/ca-trust/source/anchors/ca.crt</span><br><span class="cmd">update-ca-trust</span></td></tr>
+                <tr><td class="step">3</td><td>cli1-a</td><td><span class="cmd">scp root@srv1-cod.cod.ssa2026.region:/var/ca/cacert.pem /etc/pki/ca-trust/source/anchors/ca.crt</span><br><span class="cmd">update-ca-trust</span></td></tr>
+                <tr><td class="step">4</td><td>cli2-a</td><td><span class="cmd">scp root@srv1-cod.cod.ssa2026.region:/var/ca/cacert.pem /etc/pki/ca-trust/source/anchors/ca.crt</span><br><span class="cmd">update-ca-trust</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== ADMC ======================== -->
+    <h2>👥 ADMC на cli1-a — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда/действие</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка ADMC</td><td><span class="cmd">apt-get install -y admc</span></td></tr>
+                <tr><td class="step">2</td><td>Получить билет Kerberos</td><td><span class="cmd">kinit administrator@OFFICE.SSA2026.REGION</span> (пароль P@ssw0rd)</td></tr>
+                <tr><td class="step">3</td><td>Запуск ADMC</td><td><span class="cmd">admc</span></td></tr>
+                <tr><td class="step">4</td><td>Создать OU ofadmins</td><td>ПКМ по домену → Новый → Подразделение → имя <span class="cmd">ofadmins</span></td></tr>
+                <tr><td class="step">5</td><td>Создать OU ofusers</td><td>ПКМ по домену → Новый → Подразделение → имя <span class="cmd">ofusers</span></td></tr>
+                <tr><td class="step">6</td><td>Создать группу ofadmins</td><td>ПКМ по ofadmins → Новый → Группа → имя <span class="cmd">ofadmins</span></td></tr>
+                <tr><td class="step">7</td><td>Создать группу ofusers</td><td>ПКМ по ofusers → Новый → Группа → имя <span class="cmd">ofusers</span></td></tr>
+                <tr><td class="step">8</td><td>Создать пользователя ofadmin1</td><td>ПКМ по ofadmins → Новый → Пользователь → имя <span class="cmd">ofadmin1</span>, пароль <span class="cmd">P@ssw0rd</span></td></tr>
+                <tr><td class="step">9</td><td>Добавить ofadmin1 в группу</td><td>Свойства ofadmin1 → Входит в группы → Добавить → <span class="cmd">ofadmins</span></td></tr>
+                <tr><td class="step">10</td><td>Создать пользователя ofuser1</td><td>ПКМ по ofusers → Новый → Пользователь → имя <span class="cmd">ofuser1</span>, пароль <span class="cmd">P@ssw0rd</span></td></tr>
+                <tr><td class="step">11</td><td>Добавить ofuser1 в группу</td><td>Свойства ofuser1 → Входит в группы → Добавить → <span class="cmd">ofusers</span></td></tr>
+                <tr><td class="step">12</td><td>Создать пользователя user1</td><td>ПКМ по домену → Новый → Пользователь → имя <span class="cmd">user1</span>, пароль <span class="cmd">P@ssw0rd</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== Групповые политики ======================== -->
+    <h2>⚙️ Групповые политики на cli1-a — ТОЧНЫЕ КОМАНДЫ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Действие</th><th>Точная команда/действие</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Установка gpupdate</td><td><span class="cmd">apt-get install -y gpupdate</span></td></tr>
+                <tr><td class="step">2</td><td>Включить модуль</td><td><span class="cmd">gpupdate-setup enable</span></td></tr>
+                <tr><td class="step">3</td><td>Установка gpui</td><td><span class="cmd">apt-get install -y gpui</span></td></tr>
+                <tr><td class="step">4</td><td>Запуск ADMC</td><td><span class="cmd">admc</span> (после kinit)</td></tr>
+                <tr><td class="step">5</td><td>Создать политику</td><td>ПКМ по домену → Создать политику и связать → имя <span class="cmd">OfficePolicy</span></td></tr>
+                <tr><td class="step">6</td><td>Изменить политику</td><td>ПКМ по OfficePolicy → Изменить</td></tr>
+                <tr><td class="step">7</td><td>Настройка фона</td><td>Пользователь → Параметры → Управление панелью управления → Персонализация → Фон рабочего стола → Включить, указать путь к картинке (например, <span class="cmd">\\dc-a\sysvol\office.ssa2026.region\scripts\wallpaper.jpg</span>)</td></tr>
+                <tr><td class="step">8</td><td>Запрет изменения сети</td><td>Пользователь → Административные шаблоны → Сеть → Подключения → Запретить изменение свойств подключений к локальной сети → Включено</td></tr>
+                <tr><td class="step">9</td><td>Перезагрузить клиентов</td><td><span class="cmd">reboot</span> на cli1-a, cli2-a</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== Софтфон ======================== -->
+    <h2>📞 Софтфон (Zoiper5) — ТОЧНЫЕ НАСТРОЙКИ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Машина</th><th>Настройки SIP</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>admin-cod</td><td>Номер: <span class="cmd">101</span>, Пароль: <span class="cmd">P@ssw0rd</span>, Сервер: <span class="cmd">192.168.50.50</span></td></tr>
+                <tr><td class="step">2</td><td>cli-cod</td><td>Номер: <span class="cmd">102</span>, Пароль: <span class="cmd">P@ssw0rd</span>, Сервер: <span class="cmd">192.168.50.50</span></td></tr>
+                <tr><td class="step">3</td><td>cli1-a</td><td>Номер: <span class="cmd">201</span>, Пароль: <span class="cmd">P@ssw0rd</span>, Сервер: <span class="cmd">192.168.50.50</span></td></tr>
+                <tr><td class="step">4</td><td>cli2-a</td><td>Номер: <span class="cmd">202</span>, Пароль: <span class="cmd">P@ssw0rd</span>, Сервер: <span class="cmd">192.168.50.50</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ======================== ФИНАЛЬНЫЕ ПРОВЕРКИ ======================== -->
+    <h2>✅ ФИНАЛЬНЫЕ ПРОВЕРКИ</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead><tr><th>#</th><th>Проверка</th><th>Команда</th></tr></thead>
+            <tbody>
+                <tr><td class="step">1</td><td>Пинг rtr-cod до rtr-a</td><td><span class="cmd">ping 10.10.10.2</span></td></tr>
+                <tr><td class="step">2</td><td>Пинг с cli1-a до cli-cod</td><td><span class="cmd">ping 192.168.40.10</span></td></tr>
+                <tr><td class="step">3</td><td>Пинг с admin-cod до dc-a</td><td><span class="cmd">ping dc-a.office.ssa2026.region</span></td></tr>
+                <tr><td class="step">4</td><td>Интернет с cli1-a</td><td><span class="cmd">ping 8.8.8.8</span></td></tr>
+                <tr><td class="step">5</td><td>DNS резолв (офис)</td><td><span class="cmd">nslookup sw1-a.office.ssa2026.region 172.20.10.10</span></td></tr>
+                <tr><td class="step">6</td><td>DNS резолв (ЦОД)</td><td><span class="cmd">nslookup sw1-cod.cod.ssa2026.region 192.168.10.1</span></td></tr>
+                <tr><td class="step">7</td><td>NTP синхронизация</td><td><span class="cmd">chronyc tracking</span></td></tr>
+                <tr><td class="step">8</td><td>RADIUS вход на rtr-cod</td><td><span class="cmd">ssh netuser@rtr-cod</span> (пароль P@ssw0rd)</td></tr>
+                <tr><td class="step">9</td><td>NFS шара</td><td><span class="cmd">ls /mnt/nfs</span> на admin-cod</td></tr>
+                <tr><td class="step">10</td><td>iSCSI диск</td><td><span class="cmd">lsblk</span> на srv1-cod (должен быть sdb)</td></tr>
+                <tr><td class="step">11</td><td>LVM том</td><td><span class="cmd">lvdisplay</span> на srv1-cod</td></tr>
+                <tr><td class="step">12</td><td>PostgreSQL удаленный доступ</td><td><span class="cmd">psql -h srv2-cod.cod.ssa2026.region -U superadmin -d superadmin</span></td></tr>
+                <tr><td class="step">13</td><td>SIP звонок</td><td>Позвонить с 101 на 202</td></tr>
+                <tr><td class="step">14</td><td>Групповая политика</td><td>На cli1-a проверить фон и запрет сети</td></tr>
+                <tr><td class="step">15</td><td>SNMP на роутерах</td><td><span class="cmd">snmpwalk -v2c -c public rtr-cod</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        Диплом 2026
+    </footer>
+</body>
+</html>
+```
